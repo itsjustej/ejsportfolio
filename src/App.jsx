@@ -1,25 +1,27 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Education from './components/Education';
+import Skills from './components/Skills';
 import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="min-h-screen bg-slate-50">
+    <>
       <Navbar />
       <main>
         <Hero />
-        <Skills />
         <Experience />
         <Projects />
-        <Education />
+        <div id="about" className="wrap grid gap-16 py-20 md:py-28 lg:grid-cols-2 lg:gap-20">
+          <Education />
+          <Skills />
+        </div>
         <Contact />
       </main>
-    </div>
+    </>
   );
 }
 
